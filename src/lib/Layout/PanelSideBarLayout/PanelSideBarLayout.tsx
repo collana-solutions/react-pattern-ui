@@ -48,6 +48,11 @@ export interface PanelSideBarLayoutProps extends PropsWithChildren {
    * The style applied to the main content body.
    */
   mainContentBodyStyle?: React.CSSProperties;
+
+  /**
+   * The class name applied to the footer wrapper.
+   */
+  footerWrapperClassName?: string;
 }
 
 export const PanelSideBarLayout = <TPanelItemId extends string, TPanelItem>(props: PanelSideBarLayoutProps) => {
@@ -57,6 +62,7 @@ export const PanelSideBarLayout = <TPanelItemId extends string, TPanelItem>(prop
     navbarLeftItems,
     navbarRightItems,
     footer,
+    footerWrapperClassName,
     collapsible = true,
     useToggleButton = false,
     useResponsiveLayout = false,
@@ -106,6 +112,7 @@ export const PanelSideBarLayout = <TPanelItemId extends string, TPanelItem>(prop
         <PanelSideBarLayoutContent
           excludeSibebarMenu={excludeSibebarMenu}
           footer={footer}
+          footerWrapperClassName={footerWrapperClassName}
           isIconShownOnSidebarCollapse={isIconShownOnSidebarCollapse}
           mainContentBodyRef={mainContentBodyRef}
           mainContentBodyStyle={mainContentBodyStyle}
