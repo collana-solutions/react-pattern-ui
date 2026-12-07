@@ -9,7 +9,10 @@ import { PanelSideBarLayoutProps } from "./PanelSideBarLayout";
 export interface NavbarLayoutProps
   extends
     PropsWithChildren,
-    Pick<ComponentProps<typeof PanelSideBarLayoutContent>, "footer" | "mainContentBodyRef" | "mainContentBodyStyle">,
+    Pick<
+      ComponentProps<typeof PanelSideBarLayoutContent>,
+      "footer" | "mainContentBodyRef" | "mainContentBodyStyle" | "footerWrapperClassName"
+    >,
     Pick<PanelSideBarLayoutProps, "useResponsiveLayout" | "navbarLeftItems" | "navbarRightItems" | "brand">,
     Pick<PanelSidebarNavbarInternalProps, "theme"> {}
 
@@ -24,6 +27,7 @@ export const NavbarLayout = (props: NavbarLayoutProps) => {
     mainContentBodyRef,
     theme,
     mainContentBodyStyle,
+    footerWrapperClassName,
   } = props;
 
   return (
@@ -39,6 +43,7 @@ export const NavbarLayout = (props: NavbarLayoutProps) => {
         <PanelSideBarLayoutContent
           excludeSibebarMenu={true}
           footer={footer}
+          footerWrapperClassName={footerWrapperClassName}
           isIconShownOnSidebarCollapse={false}
           mainContentBodyRef={mainContentBodyRef}
           mainContentBodyStyle={mainContentBodyStyle}
