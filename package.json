@@ -84,7 +84,7 @@
     "rollup-plugin-typescript2": "^0.37.0",
     "sass": "^1.97.3",
     "shx": "^0.4.0",
-    "typescript": "^7.0.2",
+    "typescript": "^5.9.3",
     "yalc": "^1.0.0-pre.53"
   },
   "peerDependencies": {
